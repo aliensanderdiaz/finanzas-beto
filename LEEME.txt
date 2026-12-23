@@ -1,0 +1,8 @@
+MI BOLSILLO
+
+1. Para probar en computador, abre index.html.
+2. Para instalar en Android como PWA, publica TODOS los archivos de esta carpeta en un sitio HTTPS (por ejemplo GitHub Pages o Netlify). Abre la direccion en Chrome Android y usa Instalar aplicacion / Agregar a pantalla de inicio.
+3. No abras index.html desde el administrador de archivos del celular para instalar: se requiere HTTPS o localhost para service worker.
+4. Los datos quedan en localStorage del navegador y origen donde se use. Exporta respaldos JSON con frecuencia; borrar datos del navegador puede eliminarlos.
+5. CSV permite abrir movimientos en Excel. Importar JSON reemplaza todos los registros.
+6. Pantalla de inicio sugerida: fondo verde oscuro #123c43, icono de billetera centrado y nombre Mi Bolsillo. Android genera su splash a partir del manifest e iconos.
